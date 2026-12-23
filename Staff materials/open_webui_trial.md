@@ -11,6 +11,19 @@ The trial answers four questions.
 
 Type each result after its colon.
 
+## Before you start
+
+You need 8 GB of memory. On Windows, you need 15 GB of free internal storage, or you may use 14 GB of internal storage and supplement it with external storage (a thumb drive, an external hard drive, etc.) that has at least 2 GB of free capacity. On a Mac, you need 10 GB of free internal storage, or you may use 9 GB of internal storage with the same external storage.
+
+- Use a Windows PC with an Intel or AMD processor, or a Mac with Apple silicon. Open WebUI 0.14.3 does not install on an Intel Mac, and it may not install on an ARM Windows laptop.
+- The computer runs Windows 10 (version 22H2) or newer, or macOS 14 (Sonoma) or newer.
+- To keep the model on external storage, do the steps under "The model on external storage (optional)" in `course1_setup.md` in the `Course 1` folder before Part 1.
+
+Record these first.
+
+- Memory installed in the computer:
+- Free internal storage before you install anything:
+
 ## Part 1. Ollama's chat window
 
 1. Run `ollama pull lfm3:1.7b-qad-q4_0` in a terminal.
@@ -21,6 +34,10 @@ Type each result after its colon.
 - How many seconds did each answer take?
 - Did Run 1 state any numbers?
 - Did Run 2 give 20.0 and 25.0?
+- Free internal storage after Ollama and the model are installed:
+- Memory that Ollama uses while it answers (Task Manager on Windows, Activity Monitor on a Mac):
+- Does the Ollama app's Settings show a Model location field?
+- If you used external storage, did the model's files appear on the drive?
 
 ## Part 2. Install Open WebUI
 
@@ -28,20 +45,21 @@ On macOS or Linux, run these two commands.
 
 ```
 curl -LsSf https://astral.sh/uv/install.sh | sh
-DATA_DIR=~/.open-webui uvx --python 3.12 open-webui@latest serve
+DATA_DIR=~/.open-webui uvx --python 3.11 open-webui@latest serve
 ```
 
 On Windows, run these two commands in PowerShell.
 
 ```
 powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
-$env:DATA_DIR="C:\open-webui\data"; uvx --python 3.12 open-webui@latest serve
+$env:DATA_DIR="C:\open-webui\data"; uvx --python 3.11 open-webui@latest serve
 ```
 
 Open http://localhost:8080 and create the admin account. Ctrl+C in the terminal stops Open WebUI. The same `uvx` command starts it again.
 
 - How long did the first start take?
 - How much disk space did it use?
+- Memory that Open WebUI uses after its first chat:
 - Did the LFM3 model appear in the model selector without a connection setting?
 
 ## Part 3. Settings

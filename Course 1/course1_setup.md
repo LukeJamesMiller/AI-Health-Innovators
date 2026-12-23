@@ -6,10 +6,21 @@ NRT AI-Health Innovators. Generative AI and AI-Powered Applications.
 
 Part 1 gets you ready for Week 1. Part 2 gets you ready for Week 3. Both parts need an internet connection.
 
+## What you need
+
+You need 8 GB of memory. On Windows, you need 10 GB of free internal storage, or you may use 9 GB of internal storage and supplement it with external storage (a thumb drive, an external hard drive, etc.) that has at least 2 GB of free capacity. On a Mac, you need 5 GB of free internal storage, or you may use 4 GB of internal storage with the same external storage.
+
+- Your computer runs Windows 10 (version 22H2) or newer, or macOS 14 (Sonoma) or newer. A Chromebook, a tablet or a phone will not work.
+- You are allowed to install programs on the computer.
+- Your internet connection can handle the downloads. They total about 3.5 GB on Windows and about 1.5 GB on a Mac.
+- No graphics card (GPU) is needed.
+
+To see your memory and free storage on Windows, open Settings, then System. Memory is under About, and free storage is under Storage. On a Mac, memory is under About This Mac in the Apple menu. Free storage is under System Settings, then General, then Storage.
+
 ## Part 1. Before Week 1: Ollama and the model
 
 1. Go to https://github.com/LukeJamesMiller/AI-Health-Innovators. Press the green Code button, then press Download ZIP. Unzip the file. The Course 1 files are in the folder named `Course 1`. Keep every file in that folder.
-2. Download Ollama from https://ollama.com/download and install it. Open Ollama.
+2. Download Ollama from https://ollama.com/download and install it. Open Ollama. If you will keep the model on external storage, do the steps under "The model on external storage (optional)" now.
 3. Open a terminal. On Windows, open the Start menu, type `cmd` and press Enter. On a Mac, open the Terminal app.
 4. Type this command in the terminal and press Enter. It downloads the course model. The download is about 1 GB.
 
@@ -37,6 +48,22 @@ Every worksheet asks you to record a run this way. Your model's words will diffe
 - The model is not in the list. Run the command in step 4 again and wait until it finishes.
 - Ollama shows no chat window. Type `ollama run lfm3:1.7b-qad-q4_0` in the terminal and chat there.
 - An answer takes more than a minute. Close your other programs and try again. Tell your instructor before Week 1 if it stays slow.
+
+### The model on external storage (optional)
+
+Do these steps after step 2 and before step 4. They tell Ollama to keep the model on your external drive.
+
+1. Plug in the drive. Make a folder on it named `ollama-models`.
+2. On Windows, open the Start menu and type `environment variables`. Choose "Edit environment variables for your account". Press New. Enter `OLLAMA_MODELS` as the name. Enter the folder's location as the value, for example `E:\ollama-models`.
+3. On a Mac, open Terminal and run this command. Put your drive's name in place of DRIVE.
+
+```
+launchctl setenv OLLAMA_MODELS "/Volumes/DRIVE/ollama-models"
+```
+
+4. Quit Ollama and open it again.
+
+Keep the drive plugged in whenever you use Ollama. On a Mac, run the command in step 3 again each time you restart the computer, before you open Ollama.
 
 ## Part 2. Before Week 3: the AI Health Data Explorer
 
