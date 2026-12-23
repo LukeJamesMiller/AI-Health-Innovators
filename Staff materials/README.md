@@ -6,4 +6,4 @@ This folder is for instructors and staff. Students do not need it. The repositor
 
 | File | What it is |
 |---|---|
-| `open_webui_trial.md` | A 30-minute trial of Ollama and Open WebUI that covers Courses 1, 2 and 3 |
+| `open_webui_trial.md` | A trial of Ollama and Open WebUI that covers Courses 1, 2 and 3. It takes about an hour. |
