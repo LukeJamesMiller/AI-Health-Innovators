@@ -8,8 +8,8 @@ Name:
 
 ## What you need
 
-- The AI Health Data Explorer is running. Part 2 of `course1_setup.md` covers it.
-- Part 1 of your project sheet, `course1_project.md`, is filled in.
+- The AI Health Data Explorer is running. Part 2 of `course1_setup.md`, in the `Setup` folder, covers it.
+- Part 1 of your project sheet, `course1_project.md`, in the `Project` folder, is filled in.
 - This worksheet is open in a text editor. Type each answer after its colon. You turn in the finished worksheet.
 
 If the explorer does not run on your laptop, work with a partner whose explorer runs.
@@ -33,13 +33,13 @@ Choose Alder, Overdose deaths and Bar in the panel on the left. Read the message
 | Cobalt | 2023 | 12 | 60000 | 20.0 |
 | Cobalt | 2024 | suppressed | 62000 | unavailable |
 
-The 2024 count is suppressed. `suppression_note.md` explains why a count may be suppressed.
+The 2024 count is suppressed. `suppression_note.md`, in the `Common files` folder, explains why a count may be suppressed.
 
 Choose Cobalt, Overdose deaths and Line. Under A suppressed count, choose Enter a zero. Then choose Keep the word suppressed. Watch the chart and the message box each time.
 
 The two charts look like this side by side.
 
-![Two line charts of overdose deaths in Cobalt County. The left chart falls from 12 in 2023 to 0 in 2024. The right chart stops at 12 in 2023 and marks 2024 as suppressed.](chart_cobalt_zero_and_gap.png)
+![Two line charts of overdose deaths in Cobalt County. The left chart falls from 12 in 2023 to 0 in 2024. The right chart stops at 12 in 2023 and marks 2024 as suppressed.](../Common%20files/chart_cobalt_zero_and_gap.png)
 
 - What does the chart with the zero suggest happened in 2024?
 - What does the other chart suggest?
@@ -99,7 +99,7 @@ Finish Part 2 of the project after today. Part 2 uses the explorer.
 
 ## Bridge to practice
 
-`course1_explorer.py` is the whole application. It reads the table, draws the chart, builds the message and calls the model.
+`course1_explorer.py`, in the `Common files` folder, is the whole application. It reads the table, draws the chart, builds the message and calls the model.
 
 We simplified two things. Our table is a fixed snapshot. It already holds corrected figures. Real counts are provisional at first, and they change as more reports come in. Our rates are crude. Many published rates are age adjusted, and a crude rate cannot be compared directly with an age-adjusted rate.
 

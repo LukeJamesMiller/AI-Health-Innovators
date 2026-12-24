@@ -8,12 +8,12 @@ Name:
 
 ## What you need
 
-- Ollama is open in its chat window, and the course model is selected. Part 1 of `course1_setup.md` covers both.
+- Ollama is open in its chat window, and the course model is selected. Part 1 of `course1_setup.md`, in the `Setup` folder, covers both.
 - This worksheet is open in a text editor. Type each answer after its colon. You turn in the finished worksheet.
 
 ## The table
 
-Four counties reported overdose deaths for 2021 through 2024. These are four of the sixteen rows. The full table is in `overdose_table.csv`.
+Four counties reported overdose deaths for 2021 through 2024. These are four of the sixteen rows. The full table is in `overdose_table.csv`, in the `Common files` folder.
 
 | county | year | deaths | population | crude_rate |
 |---|---|---|---|---|

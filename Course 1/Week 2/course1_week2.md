@@ -9,7 +9,7 @@ Name:
 ## What you need
 
 - Ollama is open in its chat window, and the course model is selected.
-- The chart images are in the same folder as this worksheet.
+- The chart images are in the `Common files` folder.
 - This worksheet is open in a text editor. Type each answer after its colon. You turn in the finished worksheet.
 
 ## Worked example: Alder
@@ -50,13 +50,13 @@ crude_rate is the crude rate per 100,000. It is the number of overdose deaths fo
 
 Look at this chart by itself.
 
-![Bar chart of overdose deaths in Dune County for 2021 through 2024. The first bar is 18 and the last bar is 22.](chart_dune_deaths_bar.png)
+![Bar chart of overdose deaths in Dune County for 2021 through 2024. The first bar is 18 and the last bar is 22.](../Common%20files/chart_dune_deaths_bar.png)
 
 - In one sentence, what happened in Dune?
 
 Now look at this chart by itself.
 
-![Bar chart of the crude rate in Dune County for 2021 through 2024. The first bar is 30.0 and the last bar is 22.0.](chart_dune_rate_bar.png)
+![Bar chart of the crude rate in Dune County for 2021 through 2024. The first bar is 30.0 and the last bar is 22.0.](../Common%20files/chart_dune_rate_bar.png)
 
 - In one sentence, what happened in Dune?
 - Both charts come from the same four rows. How would you explain the difference to someone who saw only one chart?
@@ -144,13 +144,13 @@ crude_rate is the crude rate per 100,000. It is the number of overdose deaths fo
 
 This image shows the same Dune numbers as lines.
 
-![Two line charts for Dune County, 2021 to 2024. Overdose deaths go from 18 to 22. The crude rate goes from 30.0 to 22.0.](chart_dune.png)
+![Two line charts for Dune County, 2021 to 2024. Overdose deaths go from 18 to 22. The crude rate goes from 30.0 to 22.0.](../Common%20files/chart_dune.png)
 
 - What does a line suggest that the bars do not?
 
 ## Who did what
 
-Three workers took part today: Python, the model, and you. A Python program, `make_charts.py`, calculated the crude rates and drew the charts before class. Write Python, the model, or you after each task. Some tasks have two workers.
+Three workers took part today: Python, the model, and you. A Python program, `make_charts.py`, in the `Common files` folder, calculated the crude rates and drew the charts before class. Write Python, the model, or you after each task. Some tasks have two workers.
 
 - Calculated the `crude_rate` column:
 - Drew the charts:
@@ -162,8 +162,8 @@ Three workers took part today: Python, the model, and you. A Python program, `ma
 
 ## Before next week
 
-- Finish Part 2 of `course1_setup.md`. It installs the AI Health Data Explorer, which Week 3 uses.
-- Do Part 1 of `course1_project.md`. Bring that draft to the Week 3 session.
+- Finish Part 2 of `course1_setup.md`, in the `Setup` folder. It installs the AI Health Data Explorer, which Week 3 uses.
+- Do Part 1 of `course1_project.md`, in the `Project` folder. Bring that draft to the Week 3 session.
 
 ## Bridge to practice
 

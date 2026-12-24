@@ -13,8 +13,8 @@ Plan on two to three hours in all. Part 1 is a draft. Part 2 is the final versio
 Do Part 1 after Week 2. Bring it to the Week 3 session.
 
 1. Pick one county. The four counties are Alder, Birch, Cobalt and Dune.
-2. Open the chart file for your county. The four files are `chart_alder.png`, `chart_birch.png`, `chart_cobalt.png` and `chart_dune.png`.
-3. Start a new chat in Ollama. Send your county's four rows from `overdose_table.csv` with the definitions from `data_dictionary.md`. Ask for three sentences that explain what happened in the county from 2021 to 2024.
+2. Open the chart file for your county. The four files are `chart_alder.png`, `chart_birch.png`, `chart_cobalt.png` and `chart_dune.png`, in the `Common files` folder.
+3. Start a new chat in Ollama. Send your county's four rows from `overdose_table.csv` with the definitions from `data_dictionary.md`. Both files are in the `Common files` folder. Ask for three sentences that explain what happened in the county from 2021 to 2024.
 4. Check one number in the model's answer yourself. Use the table and a calculator.
 
 - Your county:

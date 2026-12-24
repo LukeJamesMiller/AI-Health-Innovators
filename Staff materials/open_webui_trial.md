@@ -24,7 +24,7 @@ You need 8 GB of memory. On Windows, you need 15 GB of free internal storage, or
 
 - Use a Windows PC with an Intel or AMD processor, or a Mac with Apple silicon. Open WebUI 0.14.3 does not install on an Intel Mac, and it may not install on an ARM Windows laptop.
 - The computer runs Windows 10 (version 22H2) or newer, or macOS 14 (Sonoma) or newer.
-- To keep the model on external storage, do the steps under "The model on external storage (optional)" in `course1_setup.md` in the `Course 1` folder when Part 1 reaches them.
+- To keep the model on external storage, do the steps under "The model on external storage (optional)" in `course1_setup.md`, in the `Setup` folder inside `Course 1`, when Part 1 reaches them.
 
 Record these first. The section "What you need" in `course1_setup.md` says where to find both numbers.
 
@@ -35,7 +35,7 @@ Record these first. The section "What you need" in `course1_setup.md` says where
 
 ### A. Follow the student setup sheet
 
-1. Open the student setup sheet in your web browser: https://github.com/LukeJamesMiller/AI-Health-Innovators/blob/main/Course%201/course1_setup.md
+1. Open the student setup sheet in your web browser: https://github.com/LukeJamesMiller/AI-Health-Innovators/blob/main/Course%201/Setup/course1_setup.md
 
 2. Do Part 1 of that sheet, steps 1 to 26, as a student would.
 
@@ -90,9 +90,9 @@ Each run starts in a new chat.
 
 5. Start a new chat.
 
-6. Open the `Course 1` folder, as in steps 2, 4 and 5 of the setup sheet. Place that window and the Ollama window side by side, so that you can see both.
+6. Open the `Course 1` folder, as in steps 2, 4 and 5 of the setup sheet. Open the `Common files` folder inside it. Place that window and the Ollama window side by side, so that you can see both.
 
-7. Drag `data_dictionary.md` from the folder window onto the Ollama window and let go.
+7. Drag `data_dictionary.md` from the `Common files` window onto the Ollama window and let go.
 
 8. Drag `overdose_table.csv` onto the Ollama window the same way.
 

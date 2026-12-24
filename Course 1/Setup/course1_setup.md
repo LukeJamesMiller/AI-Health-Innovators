@@ -69,7 +69,7 @@ Part 1 takes about 30 minutes, plus the time your downloads take.
 
     You should now see seven folders and one file. One of the folders is named `Course 1`.
 
-5. Open the `Course 1` folder. These are your course files. Leave them in this folder and do not rename them.
+5. Open the `Course 1` folder. It holds six folders and one file. The folders are `Setup`, `Common files`, `Week 1`, `Week 2`, `Week 3` and `Project`. Leave every file where it is and do not rename anything.
 
 ### B. Install Ollama
 
@@ -225,7 +225,7 @@ Keep the drive plugged in whenever you use Ollama.
 
 ## Part 2. Before Week 3: Python and the AI Health Data Explorer
 
-The AI Health Data Explorer is a program in your `Course 1` folder. It is written in Python, so your computer needs Python to run it. You do not write any Python. Part 2 takes about 20 minutes.
+The AI Health Data Explorer is a program in the `Common files` folder, inside your `Course 1` folder. It is written in Python, so your computer needs Python to run it. You do not write any Python. Part 2 takes about 20 minutes.
 
 ### A. Install Python
 
@@ -250,16 +250,17 @@ The AI Health Data Explorer is a program in your `Course 1` folder. It is writte
 
 ### B. Start the explorer
 
-3. Open a terminal in your `Course 1` folder.
+3. Open a terminal in your `Common files` folder.
     - **Windows:**
         - Open your `Course 1` folder in File Explorer. Part 1, steps 2, 4 and 5 show the way.
+        - Open the `Common files` folder inside it.
         - Click the empty space at the right end of the address bar at the top of the window. The folder's location turns into highlighted text.
-        - Type `powershell` and press Enter. A window with a dark or blue background opens. Its last line ends with `Course 1>`.
+        - Type `powershell` and press Enter. A window with a dark or blue background opens. Its last line ends with `Common files>`.
     - **Mac:**
-        - Open the folder `AI-Health-Innovators-main` in Finder, so that you can see the `Course 1` folder.
+        - Open your `Course 1` folder in Finder, so that you can see the `Common files` folder. Part 1, steps 2, 4 and 5 show the way.
         - Open a terminal, as in Part 1, step 17.
         - Type `cd` and then one space. Do not press Return yet.
-        - Drag the `Course 1` folder from the Finder window onto the terminal window.
+        - Drag the `Common files` folder from the Finder window onto the terminal window.
         - Press Return.
 
 4. Install the two packages that the explorer needs. Copy the line for your computer, paste it into the terminal and press Enter.
@@ -279,7 +280,7 @@ The AI Health Data Explorer is a program in your `Course 1` folder. It is writte
     - To copy a line from this page, select the copy icon at the right end of its gray box.
     - To paste, press Ctrl+V on Windows or Command+V on a Mac.
     - Many lines scroll by. Yellow warning lines are fine.
-    - Wait until the lines stop and the last line ends with `Course 1>` on Windows or with `%` on a Mac. This takes a few minutes.
+    - Wait until the lines stop and the last line ends with `Common files>` on Windows or with `%` on a Mac. This takes a few minutes.
 
 5. Make sure Ollama is open, as in Part 1, step 8.
 
@@ -314,7 +315,7 @@ To start the explorer again later, do steps 3, 5 and 6.
 
 - **Windows says `py` is not recognized.** Close the terminal. Do step 2 again, then step 3.
 - **The Mac asks to install the command line developer tools.** Select **Cancel**. Do step 2 again. Then close the terminal and do step 3 again.
-- **The terminal says that `course1_explorer.py` does not exist.** The terminal is not in your `Course 1` folder. Close it and do step 3 again.
+- **The terminal says that `course1_explorer.py` does not exist.** The terminal is not in your `Common files` folder. Close it and do step 3 again.
 - **A red box on the page says it failed to connect to Ollama.** Open Ollama. Then select **Send the message to the model** again.
 - **A red box on the page says the model was not found.** Do Part 1, section C.
 - **The browser does not open.** Open your web browser, type `http://127.0.0.1:8501` in the address bar and press Enter.
