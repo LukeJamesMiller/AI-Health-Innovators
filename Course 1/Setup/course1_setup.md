@@ -81,7 +81,7 @@ Ollama is the program that runs the AI model on your computer.
 
 7. Install Ollama.
     - **Windows:**
-        - In your Downloads folder, double-click `OllamaSetup.exe`.
+        - In your Downloads folder, double-click `OllamaSetup.exe`. *Be patient.  It may take a moment for the dialog to pop up.  If you double click multiple times, it will open multiple installers*
         - Select **Install**.
         - Wait until the installer finishes.
     - **Mac:**
