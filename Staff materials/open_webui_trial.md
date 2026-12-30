@@ -1,6 +1,6 @@
 # Trial of Ollama and Open WebUI
 
-Allow about an hour on a laptop. Nobody has run these steps from start to finish yet. The Ollama steps come from the first trial run and from Ollama's website. The Open WebUI steps come from the Open WebUI documentation and from the README of the Open WebUI desktop app, both read on December 23, 2026.
+Allow about an hour on a laptop. Nobody has run these steps from start to finish yet. The Ollama steps come from the first trial run and from Ollama's website. The steps that install Open WebUI come from the README of the Open WebUI desktop app, read on December 23, 2026. The steps inside Open WebUI, from Part 2, step 5, onward, were checked against the screens of Open WebUI 0.14.3 on December 30, 2026. That check ran on Linux, with Open WebUI installed without the desktop app and with its sign-in turned off. Step 6 of Part 2, which creates the account, was read but not run.
 
 The trial answers four questions.
 
@@ -176,23 +176,29 @@ Open WebUI installs through its desktop app. This part needs no terminal.
 - Minutes from step 4 until Open WebUI opened:
 
 6. Create the first account. This account is the administrator. It is stored on this laptop only.
-    - Type a name.
-    - Type an email address.
-    - Type a password. Keep the password.
-    - Select the button that creates the account.
+    - Type a name in the box under **Name**.
+    - Type an email address in the box under **Email**.
+    - Type a password in the box under **Password**. Keep the password.
+    - Select **Create Admin Account**.
+    - If a window titled **What's New in Open WebUI** covers the page, select **Okay, Let's Go!** at its lower right.
 
 7. Make sure Ollama is open.
 
 8. Choose the model.
-    - At the top of the chat page, select the model name. A list opens.
-    - Select `lfm3:1.7b-qad-q4_0`.
+    - Find the model name. It is inside the box where you type, at the lower right of that box.
+    - If it reads `lfm3:1.7b-qad-q4_0`, go to step 9.
+    - If it reads anything else, such as **Select a model**, select it. A list opens.
+    - Select `lfm3:1.7b-qad-q4_0` in the list.
 
     If the list does not hold `lfm3:1.7b-qad-q4_0`, do these lines and then do step 8 again.
 
-    - Open the administrator's settings, as in Part 3, step 1.
-    - Select **Connections**.
-    - Turn on **Ollama API**. Its address should read `http://localhost:11434`.
-    - Select **Save**.
+    - Open **Settings**, as in Part 3, step 1.
+    - Under the heading **AI**, select **Connections**.
+    - Find the row that carries the label **Ollama**. Its address should read `http://localhost:11434`.
+    - Turn on the switch at the right end of that row.
+    - Select **Save** at the lower right.
+    - If a window titled **Unsaved changes** opens, select **Save** in that window too.
+    - Select **Back** at the upper-left corner of the Settings page. The page closes and the chat returns.
 
 9. Type this question and press Enter.
 
@@ -211,38 +217,45 @@ Open WebUI installs through its desktop app. This part needs no terminal.
 
 ## Part 3. Settings
 
-1. Open the administrator's settings.
-    - Select your name in the lower-left corner of the Open WebUI window.
-    - Select **Settings**. The list on the left has a section for the administrator.
+1. Open **Settings**.
+    - Look at the left edge of the Open WebUI window. If it shows a narrow column of small pictures with no words, select the top picture. Its label reads **Open Sidebar** when the mouse rests on it. The column widens into a list with words, and it stays wide.
+    - Select your name in the lower-left corner of the window. A menu opens.
+    - Select **Settings**. The Settings page opens in place of the chat. The list on its left has the headings **Personal**, **Data**, **System**, **AI** and **Capabilities**.
 
-    If you see no section for the administrator, select your name, then **Admin Panel**, then **Settings**. Use that page wherever this sheet says "admin section".
-
-- Which of the two ways showed the administrator's settings?
+- Was the left edge a narrow column of pictures at first?
+- Write the headings in the list of the Settings page if they differ from those five:
 
 ### A. Give the model only our functions
 
-2. In the admin section, select **Models**.
+2. Under the heading **AI**, select **Models**.
 
 3. Select `lfm3:1.7b-qad-q4_0`. Its settings open.
 
-4. Under **Capabilities**, turn off **Builtin Tools**.
+4. Turn off the built-in tools.
+    - Select the row **Features**. A set of switches opens under it.
+    - Turn off the switch **Builtin Tools** in that set. Leave the separate row named **Builtin Tools**, further down, as it is.
 
-5. Select **Save**.
+5. Select **Save & Update** at the lower right. A message reads **Model updated successfully**.
 
 ### B. Turn on approval
 
-6. In the admin section, select **Features**.
+6. Under the heading **System**, select **Features**.
 
-7. Turn on **Tool Permissions**. Open WebUI marks it as experimental.
+7. Turn on **Tool Permissions**.
+    - Scroll down to the heading **Tools**.
+    - Turn on the switch **Tool Permissions**. Open WebUI marks it as experimental.
 
-8. Select **Save**.
+8. Save the change.
+    - Select **Save** at the lower right. A window titled **Unsaved changes** opens and lists the change.
+    - Select **Save** in that window too. A message reads **Settings saved successfully!**
+    - Select **Back** at the upper-left corner of the Settings page. The page closes and the chat returns.
 
 ### C. Function calling
 
 Leave **Function Calling** on **Default**. Change nothing.
 
-- Was **Builtin Tools** under **Capabilities**?
-- Was **Tool Permissions** under **Features**?
+- Was the switch **Builtin Tools** in the set under the row **Features**?
+- Was **Tool Permissions** on the **Features** page, under the heading **Tools**?
 - Names on your screen that differed from this part:
 
 ## Part 4. Course 2
@@ -259,22 +272,24 @@ Leave **Function Calling** on **Default**. Change nothing.
     - **Windows:** Press Ctrl+A, then Ctrl+C.
     - **Mac:** Press Command+A, then Command+C.
 
-4. In Open WebUI, select **Workspace** in the list on the left.
+4. In Open WebUI, select **Workspace** in the list on the left. If the list is a narrow column of pictures, widen it first, as in Part 3, step 1.
 
-5. Select **Tools** at the top of the page.
+5. Select **Tools** in the row that reads **Models**, **Knowledge**, **Prompts**, **Skills** and **Tools**, near the top of the page.
 
-6. Select **+**, then select **Create**. An editor opens.
+6. Select **+** at the right end of the row that holds **Search Tools**. Do not select the small arrow next to it. Do not select the **+** in the row of tabs at the very top. An editor opens. It already holds sample code.
 
 7. Click inside the large box that holds code. Replace everything in it with the text you copied.
     - **Windows:** Press Ctrl+A, then Ctrl+V.
     - **Mac:** Press Command+A, then Command+V.
 
-8. Read the name field above the code. It should read `County overdose series`. Type that name if the field is empty.
+8. Read the name field above the code. It should read `County Overdose Series`. Open WebUI capitalizes each word of the name. Type that name if the field is empty.
 
-9. Select **Save**. If a warning asks you to confirm, confirm it.
+9. Save the tool.
+    - Select **Save & Create** at the lower right. A window titled **Confirm your action** opens.
+    - Select **Confirm**. The list of tools opens, and it holds **County Overdose Series**.
 
 - Did the name and the description fill in by themselves?
-- If a warning appeared, what did it say?
+- Did a window titled **Confirm your action** appear? If another warning appeared, what did it say?
 
 ### B. Questions A and B, with one tool
 
@@ -282,23 +297,35 @@ Do steps 10 to 16 for question A. Then do them again for question B.
 
 10. Select **New Chat** at the top of the list on the left.
 
-11. Read the model name at the top of the page. It should read `lfm3:1.7b-qad-q4_0`. Select it and change it if it reads something else.
+11. Read the model name. It is inside the box where you type, at the lower right of that box. It should read `lfm3:1.7b-qad-q4_0`. Select it and change it if it reads something else.
 
 12. Turn on the tool.
-    - Select **+** next to the box where you type.
+    - Select **+** at the lower left of the box where you type. A menu opens.
     - Select **Tools**.
-    - Turn on **County overdose series**.
+    - Turn on **County Overdose Series**.
+    - Press Esc twice. The menu closes.
 
 13. Ask for approval before each call.
     - Select **+** again.
-    - Select **Tool Permissions**.
+    - Select **Tool Permissions**. It offers **Full access** and **Ask for approval**.
     - Select **Ask for approval**.
+    - Press Esc until the menu closes.
 
 14. Type the question and press Enter.
 
-15. The reply stops and shows **Allow** and **Deny**. Before you select either one, write down the function name and the arguments, if the screen shows them. Then select **Allow**.
+15. Read the call before it runs.
+    - Wait until the reply stops at a line that reads **Exploring get_series**, with **Allow** and **Deny** at its right end. This can take a minute or two. Once both tools are on, the line may read **Exploring compare_years**.
+    - If the answer arrives with no such line, the model made no call. Write that down and go on to the next question.
+    - Select the words **Exploring get_series**. Two lines open under them.
+    - Select the line **Allow get_series?**. The arguments appear under the word **INPUT**.
+    - Write down the function name and the arguments.
+    - Select **Allow**.
+    - If the reply stops at another call, do the last four lines again.
 
-16. When the answer has ended, select **View Result from County overdose series** and read what the function returned.
+16. Read what the function returned.
+    - Wait until the answer has ended.
+    - Look for the word **OUTPUT** above the answer. If you do not see it, select **Explored get_series**, then select **View Result from get_series**.
+    - Read the lines under **OUTPUT**. They are what the function returned.
 
 For each question, record the function, the arguments, and whether the final answer was right.
 
@@ -307,11 +334,11 @@ For each question, record the function, the arguments, and whether the final ans
 
 ### C. Add the second tool
 
-17. Do steps 1 to 9 again with `compare_years_tool.py`. In step 8, the name should read `Compare two years`.
+17. Do steps 1 to 9 again with `compare_years_tool.py`. In step 8, the name should read `Compare Two Years`.
 
 ### D. Questions C, D and E, with both tools
 
-Do steps 10 to 16 for each question. In step 12, turn on both **County overdose series** and **Compare two years**.
+Do steps 10 to 16 for each question. In step 12, turn on both **County Overdose Series** and **Compare Two Years**. In steps 15 and 16, the lines end in `compare_years` when the model calls that function.
 
 - C. How much did the crude rate change in Alder from 2023 to 2024?
 - D. How much did the crude rate change from 2023 to 2024?
@@ -336,32 +363,43 @@ Our documents are a few hundred characters each. With its default settings, Open
 
 ### A. Settings
 
-1. Open the admin section of the settings, as in Part 3, step 1. Select **Documents**.
+1. Open the document settings.
+    - Open **Settings**, as in Part 3, step 1.
+    - Under the heading **Capabilities**, select **Documents**.
 
-2. Find **Full Text Threshold (Characters)**. Change `50000` to `0`.
+2. Find **Full Text Threshold (Characters)**, under the heading **Retrieval**. Change `50000` to `0`.
 
-3. Find **Top K**. Change `10` to `2`.
+3. Find **Top K**, under the same heading. Change `10` to `2`.
 
-4. Select **Save**.
+4. Save the changes.
+    - Select **Save** at the lower right. A window titled **Unsaved changes** opens and lists both changes.
+    - Select **Save** in that window too. A message reads **Settings saved successfully!**
 
-5. In the admin section, select **Models**. Then select `lfm3:1.7b-qad-q4_0`.
+5. Open the model's settings.
+    - Under the heading **AI**, select **Models**.
+    - Select `lfm3:1.7b-qad-q4_0`.
 
-6. Under **Capabilities**, turn on **Preload files**. If you do not see **Preload files**, turn on **File Upload** first. Leave **Builtin Tools** off.
+6. Turn on **Preload files**.
+    - Select the row **Features**. A set of switches opens under it.
+    - Turn on the switch **Preload files**. If you do not see **Preload files**, turn on **File Upload** first.
+    - Leave the switch **Builtin Tools** off.
 
-7. Select **Save**.
+7. Save the change.
+    - Select **Save & Update** at the lower right.
+    - Select **Back** at the upper-left corner of the Settings page. Two places read **Back**. Use the one in the corner, above the list on the left. The page closes and the chat returns.
 
 ### B. Make the knowledge base
 
 8. Open the list of knowledge bases.
     - Select **Workspace** in the list on the left.
-    - Select **Knowledge** at the top of the page.
+    - Select **Knowledge** in the row that reads **Models**, **Knowledge**, **Prompts**, **Skills** and **Tools**, near the top of the page.
 
-9. Select **Create**.
+9. Select **+** at the right end of the row that holds **Search Knowledge**. A window titled **Create a knowledge base** opens.
 
 10. Fill in the form.
-    - Type `County reports` as the name.
-    - Type `Short reports about four made-up counties` as the description.
-    - Select the button that creates the knowledge base.
+    - Type `County reports` in the box under **What are you working on?**
+    - Type `Short reports about four made-up counties` in the box under **What are you trying to achieve?**
+    - Select **Create Knowledge**. The page of the new knowledge base opens.
 
 11. Select **+** next to **Search Files**. Then select **Upload files**. A window for choosing files opens.
 
@@ -388,16 +426,21 @@ Our documents are a few hundred characters each. With its default settings, Open
 
 Do steps 14 to 17 for each question.
 
-14. Select **New Chat**. Read the model name at the top. It should read `lfm3:1.7b-qad-q4_0`.
+14. Select **New Chat**. Read the model name inside the box where you type, at the lower right of that box. It should read `lfm3:1.7b-qad-q4_0`.
 
 15. Attach the knowledge base.
-    - Select **+** next to the box where you type.
-    - Select **Attachments**, then **Attach Knowledge**.
-    - Select **County reports**.
+    - Select **+** at the lower left of the box where you type.
+    - Select **Attachments**.
+    - Select **Attach Knowledge**.
+    - Select **County reports**. It now shows at the top of the box where you type, with the word **Knowledge**.
+    - Press Esc if the menu is still open.
 
 16. Type the question and press Enter.
 
-17. When the answer has ended, read the sources listed under it.
+17. Read the sources.
+    - Wait until the answer has ended. This can take a few minutes. A line above the answer reads **Retrieved 2 sources**.
+    - Select the button under the answer that reads **2 Sources**. The documents are listed under it.
+    - The number in both places follows **Top K**.
 
 For each question, record the documents listed as sources and the answer.
 
@@ -407,9 +450,12 @@ For each question, record the documents listed as sources and the answer.
 ### D. Question H, with Top K at 1
 
 18. Change **Top K** to `1`.
-    - Open the admin section of the settings and select **Documents**.
+    - Open **Settings**, as in Part 3, step 1.
+    - Under the heading **Capabilities**, select **Documents**.
     - Change **Top K** to `1`.
-    - Select **Save**.
+    - Select **Save** at the lower right.
+    - Select **Save** in the window titled **Unsaved changes**.
+    - Select **Back** at the upper-left corner of the Settings page.
 
 19. Do steps 14 to 17 for question H.
 
@@ -430,9 +476,12 @@ For each question, record the documents listed as sources and the answer.
 - I. How many overdose deaths did Alder report in 2024?
 
 23. Change **Top K** to `3`.
-    - Open the admin section of the settings and select **Documents**.
+    - Open **Settings**, as in Part 3, step 1.
+    - Under the heading **Capabilities**, select **Documents**.
     - Change **Top K** to `3`.
-    - Select **Save**.
+    - Select **Save** at the lower right.
+    - Select **Save** in the window titled **Unsaved changes**.
+    - Select **Back** at the upper-left corner of the Settings page.
 
 24. Do steps 14 to 17 for questions J and K.
 
@@ -445,14 +494,19 @@ For each question, record the documents listed as sources and the answer.
 ### F. The default behavior, once
 
 25. Put the threshold back.
-    - Open the admin section of the settings and select **Documents**.
+    - Open **Settings**, as in Part 3, step 1.
+    - Under the heading **Capabilities**, select **Documents**.
     - Change **Full Text Threshold (Characters)** back to `50000`.
-    - Select **Save**.
+    - Select **Save** at the lower right.
+    - Select **Save** in the window titled **Unsaved changes**.
 
 26. Turn the built-in tools back on.
-    - In the admin section, select **Models**. Then select `lfm3:1.7b-qad-q4_0`.
-    - Under **Capabilities**, turn on **Builtin Tools**.
-    - Select **Save**.
+    - Under the heading **AI**, select **Models**.
+    - Select `lfm3:1.7b-qad-q4_0`.
+    - Select the row **Features**. A set of switches opens under it.
+    - Turn on the switch **Builtin Tools** in that set.
+    - Select **Save & Update** at the lower right.
+    - Select **Back** at the upper-left corner of the Settings page. Use the one in the corner, above the list on the left.
 
 27. Do steps 14 to 17 for question H again.
 
